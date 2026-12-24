@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>admin.shiftup</title>
+  <script>
+    (function() {
+      var host = location.hostname || '';
+      var segs = (location.pathname || '/').split('/').filter(Boolean);
+      var base = host.endsWith('github.io') && segs.length > 0 ? ('/' + segs[0] + '/') : '/';
+      location.replace(base + 'auth/');
+    })();
+  </script>
+</head>
+<body></body>
+</html>
